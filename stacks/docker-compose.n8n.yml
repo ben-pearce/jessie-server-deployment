@@ -1,7 +1,7 @@
 name: n8n
 services:
   n8n:
-    image: n8nio/n8n:2.50.3@sha256:6dc48a8dbdfe070b3babacd128995635e61cd19da9172b9aa0d5546792bd4a23
+    image: n8nio/n8n:2.50.11@sha256:7c7e05379833719a0956c63d4c729420cb47e872614557df03521b81c0ab0fa5
     container_name: n8n
     volumes:
       - ${DATA_DIR}/n8n:/home/node/.n8n
