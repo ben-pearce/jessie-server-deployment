@@ -43,7 +43,7 @@ This repository holds my docker compose files and configuration files for servic
 | [immich-machine-learning](./stacks/docker-compose.immich.yml#L7)  |  |  |  |
 | [immich-postgres](./stacks/docker-compose.immich.yml#L32)  |  |  |  |
 | [immich-server](./stacks/docker-compose.immich.yml#L52)  | Photo & Video Backup Solution |  | [GitHub](https://github.com/immich-app/immich), [Website](https://immich.app/) |
-| [immich-valkey](./stacks/docker-compose.immich.yml#L89)  |  |  |  |
+| [immich-valkey](./stacks/docker-compose.immich.yml#L90)  |  |  |  |
 | [jellyfin](./stacks/docker-compose.jellyfin.yml#L8)  | The Free Software Media System. |  | [GitHub](https://github.com/jellyfin/jellyfin) |
 | [karakeep-chrome](./stacks/docker-compose.karakeep.yml#L5)  |  |  |  |
 | [karakeep-meilisearch](./stacks/docker-compose.karakeep.yml#L22)  |  |  |  |
