@@ -32,7 +32,7 @@ services:
       glance.description: Music Streaming
       glance.category: music
   octo-fiesta:
-    image: ghcr.io/v1ck3s/octo-fiesta:v0.11@sha256:0e417d69652c72787bacf38dba152bd6ae729b8496ba08a6e3a77c7ac4d45602
+    image: ghcr.io/v1ck3s/octo-fiesta:v0.12@sha256:40b6b55f1a7d7949edf2d0fe3dfa66c9ec923b18172b817a4447bc5c80eef01e
     container_name: octo-fiesta
     volumes:
       - music:/music
