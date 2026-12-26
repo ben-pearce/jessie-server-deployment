@@ -55,6 +55,7 @@ services:
       - immich-valkey
     volumes:
       - photos:/usr/src/app/upload
+      - immich-server-cache:/cache
       - /etc/localtime:/etc/localtime:ro
     secrets:
       - immich_postgres_password
@@ -104,6 +105,8 @@ volumes:
     name: immich-postgres
   immich-model-cache:
     name: immich-model-cache
+  immich-server-cache:
+    name: immich-server-cache
 secrets:
   immich_postgres_password:
     file: ../.secrets/immich_postgres_password
