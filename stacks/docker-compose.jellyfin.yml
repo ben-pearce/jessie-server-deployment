@@ -4,7 +4,7 @@ include:
   - common/docker-compose.volumes.yml
 services:
   jellyfin:
-    image: lscr.io/linuxserver/jellyfin:10.11.11ubu2604-ls47@sha256:438e44330078e6b1a810fdec9dc0f4773e6595edb137c5eb4417a516da4c7f0e
+    image: lscr.io/linuxserver/jellyfin:12.4ubu2604-ls65@sha256:fde80fd0b765cc26d60ae1d61ad33c486c04c76a2f1bce0eb9abacd1febf4448
     container_name: jellyfin
     volumes:
       - ${DATA_DIR}/jellyfin:/config
@@ -19,7 +19,7 @@ services:
       TZ: ${TZ}
       VERSION: latest
       JELLYFIN_PublishedServerUrl: https://jellyfin.${HOST}
-      DOCKER_MODS: ghcr.io/ben-pearce/remote-ffmpeg-docker-mod:v0.6.14
+      DOCKER_MODS: ghcr.io/ben-pearce/remote-ffmpeg-docker-mod:v0.7.0
       REMOTE_FFMPEG_USER: ffmpeg
       REMOTE_FFMPEG_HOST: pve.benpearce.io
       REMOTE_FFMPEG_BINARY: /usr/lib/jellyfin-ffmpeg/ffmpeg
