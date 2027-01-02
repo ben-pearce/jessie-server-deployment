@@ -1,7 +1,7 @@
 name: freshrss
 services:
   freshrss:
-    image: lscr.io/linuxserver/freshrss:1.31.0-ls337@sha256:d087cc5d1742572c17fefd144da10d95319b66474f546ceb819bd642c5ec7b75
+    image: lscr.io/linuxserver/freshrss:1.31.1-ls338@sha256:f54cd78fc48507fe330383e998189b40b33643e31983ac36072a4f569b36c96e
     container_name: freshrss
     volumes:
       - ${DATA_DIR}/freshrss:/config
