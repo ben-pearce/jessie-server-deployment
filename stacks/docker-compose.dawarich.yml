@@ -1,7 +1,7 @@
 name: dawarich
 services:
   dawarich-app:
-    image: freikin/dawarich:1.25.0@sha256:fdab10079b4cb8f2eacbcf1f929e0b5070d7a2ee9f8e03c1e1465fcc4be2dd85
+    image: freikin/dawarich:1.26.1@sha256:a954e5b3a8a47dfe5ddc28cce8a840ae02cdd16ceda399ec0ad26366bfb6d737
     container_name: dawarich-app
     depends_on:
       dawarich-postgres:
@@ -123,7 +123,7 @@ services:
       glance.name: KV
       glance.category: cloud
   dawarich-sidekiq:
-    image: freikin/dawarich:1.25.0@sha256:fdab10079b4cb8f2eacbcf1f929e0b5070d7a2ee9f8e03c1e1465fcc4be2dd85
+    image: freikin/dawarich:1.26.1@sha256:a954e5b3a8a47dfe5ddc28cce8a840ae02cdd16ceda399ec0ad26366bfb6d737
     container_name: dawarich-sidekiq
     depends_on:
       dawarich-app:
